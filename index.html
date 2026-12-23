@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="unstyled">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>臺中市青年資源整合平台｜IA 四架構無風格原型實驗總控台</title>
+  <link rel="stylesheet" href="./shared/tokens.css">
+  <link rel="stylesheet" href="./shared/base.css">
+  <script defer src="./shared/ssot-fallback.js"></script>
+  <script defer src="./shared/ssot-adapter.js"></script>
+  <script defer src="./shared/telemetry.js"></script>
+  <script defer src="./shared/platform-ui.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <a href="#main-content" class="skip-link visually-hidden">跳至主要內容</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="./index.html">
+          資訊結構測試｜IA 實證實驗總控台
+          <small>研究員專用控制中心（受試者測試進行時不會看見本頁面與任何計時數據）</small>
+        </a>
+        <div id="ssot-status" class="tag" aria-live="polite">載入資料源中…</div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main container stack-lg" tabindex="-1">
+      <section class="wf-surface stack-md" aria-labelledby="setup-heading">
+        <h1 id="setup-heading">實驗參數設定與受測入口</h1>
+        <p>請先於此處設定受試者編號與題組，再點擊下方對應架構的「啟動正式受測」。受測畫面將自動切換為<strong>無計時、無研究後台資訊、且具備題前預備遮罩</strong>的純淨環境；所有指標將於背景靜默寫入瀏覽器 <code>localStorage</code>。</p>
+
+        <div class="grid-2">
+          <div class="wf-box stack-sm">
+            <label for="ctrl-participant"><strong>受試者匿名編號</strong>（例如 P01–P15）</label>
+            <input type="text" id="ctrl-participant" value="P01">
+            <p class="resource-card-meta">請於每位受試者開始前設定編號，建議搭配順序平衡表交替先測版本。</p>
+          </div>
+
+          <fieldset class="wf-box stack-sm">
+            <legend><strong>本次測驗題組選擇</strong></legend>
+            <label class="filter-option" for="set-core3">
+              <input type="radio" id="set-core3" name="task-set" value="core3">
+              <span>核心 3 題（流程書預設：跨界併領、大四創業、心理諮商）</span>
+            </label>
+            <label class="filter-option" for="set-manual7">
+              <input type="radio" id="set-manual7" name="task-set" value="manual7">
+              <span>完整 7 題（設計手冊 T1–T7 跨局處邊界壓力測試題組）</span>
+            </label>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="stack-md" aria-labelledby="proto-heading">
+        <h2 id="proto-heading">四套互斥資訊架構無風格原型（選擇「正式受測」或「自由展示」）</h2>
+        <div class="grid-2">
+          <article class="resource-card">
+            <div class="resource-card-header">
+              <h3>方案 A｜核心任務驅動型（Top-Tasks &amp; Action-First）</h3>
+              <span class="tag tag-inverse">LATCH: Hierarchy + 動詞任務</span>
+            </div>
+            <p>打散局處邊界，依青年高頻動詞目標排序（找資金需還款 → 領補助免還款 → 找工作職訓 → 找空間 → 找顧問 → 提案創生），驗證純任務導向的尋路效率。</p>
+            <div class="resource-card-actions">
+              <a href="./prototype-a/index.html?mode=test" data-proto-launch="a" data-launch-mode="test"><strong>啟動正式受測（版本 A）</strong></a>
+              <a href="./prototype-a/index.html?mode=demo" data-proto-launch="a" data-launch-mode="demo">自由預覽／展示</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-card-header">
+              <h3>方案 B｜生命階段與身分情境型（Life-Stage &amp; Persona）</h3>
+              <span class="tag tag-inverse">LATCH: Time + 身分情境</span>
+            </div>
+            <p>以純粹身分作為第一層入口（在學 → 求職轉職 → 創業初期 → 成家生活 → 公共創生），專區內採多重掛載與性質快篩，驗證打包式導流與意外發現率。</p>
+            <div class="resource-card-actions">
+              <a href="./prototype-b/index.html?mode=test" data-proto-launch="b" data-launch-mode="test"><strong>啟動正式受測（版本 B）</strong></a>
+              <a href="./prototype-b/index.html?mode=demo" data-proto-launch="b" data-launch-mode="demo">自由預覽／展示</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-card-header">
+              <h3>方案 C｜分面篩選資料庫型（Faceted Hub）</h3>
+              <span class="tag tag-inverse">LATCH: 正交分面引擎</span>
+            </div>
+            <p>放棄深層樹狀目錄，首頁即全站資源查詢庫：提供 5 組熱門快速篩選組合與 6 組多條件 Checkbox 篩選器（含即時件數），並獨立升階「補助重複請領檢查」。</p>
+            <div class="resource-card-actions">
+              <a href="./prototype-c/index.html?mode=test" data-proto-launch="c" data-launch-mode="test"><strong>啟動正式受測（版本 C）</strong></a>
+              <a href="./prototype-c/index.html?mode=demo" data-proto-launch="c" data-launch-mode="demo">自由預覽／展示</a>
+            </div>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-card-header">
+              <h3>方案 D｜雙軸混合導流型（Hybrid Topic-Task Matrix）</h3>
+              <span class="tag tag-inverse">實務演進基準對照組</span>
+            </div>
+            <p>保留優化後 4 大主題導覽骨幹與獨立「補助攻略與重複請領檢查」，首頁第一屏並置「想辦的事快搜 × 目前身分快篩」雙捷徑，評估行政落地與尋路平衡。</p>
+            <div class="resource-card-actions">
+              <a href="./prototype-d/index.html?mode=test" data-proto-launch="d" data-launch-mode="test"><strong>啟動正式受測（版本 D）</strong></a>
+              <a href="./prototype-d/index.html?mode=demo" data-proto-launch="d" data-launch-mode="demo">自由預覽／展示</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="stack-md" aria-labelledby="telemetry-heading">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+          <h2 id="telemetry-heading">行為遙測紀錄與一鍵匯出（僅研究員可見）</h2>
+          <div class="chip-row">
+            <button type="button" id="btn-export-csv" class="btn-primary">一鍵匯出 CSV（Excel 相容）</button>
+            <button type="button" id="btn-export-json">一鍵匯出 JSON</button>
+            <button type="button" id="btn-clear-confirm">清除所有實驗紀錄</button>
+          </div>
+        </div>
+
+        <div id="telemetry-summary" class="grid-3"></div>
+
+        <div class="stack-sm">
+          <h3>分面篩選條件勾選頻率統計（含方案 B／C／A／D）</h3>
+          <div id="facet-stats-wrap"></div>
+        </div>
+
+        <div class="stack-sm">
+          <h3>任務執行明細紀錄表（含自動標的對照參考）</h3>
+          <div id="runs-table-wrap"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>單一事實來源（SSOT）：<code>taichung_youth_resources_ssot.json</code>（所有原型共用同一真實資料集與純灰階樣式令牌）。</p>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="clear-dialog" class="wf-dialog" closedby="any" aria-labelledby="clear-title">
+    <div class="dialog-head">
+      <h1 id="clear-title">確認清除所有遙測紀錄？</h1>
+      <button type="button" id="clear-close">取消</button>
+    </div>
+    <div class="dialog-body">
+      <p>此操作將清空目前儲存在瀏覽器 <code>localStorage</code> 內的全部受試者任務計時與點擊資料，建議先匯出 CSV 或 JSON 備份。</p>
+    </div>
+    <div class="dialog-foot">
+      <button type="button" id="clear-cancel">保留資料</button>
+      <button type="button" id="clear-execute" class="btn-primary">確認全部清除</button>
+    </div>
+  </dialog>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var ui = window.TCYouthUI;
+      var tel = window.TCYouthTelemetry;
+      var el = ui.el;
+
+      window.TCYouthData.loadSSOT('./taichung_youth_resources_ssot.json')
+        .then(function (data) {
+          document.getElementById('ssot-status').textContent =
+            'SSOT 已載入：' + data.resources.length + ' 筆跨局處真實資源（v' + data.meta.version + '）';
+        })
+        .catch(function (err) {
+          document.getElementById('ssot-status').textContent = '資料載入失敗：' + err.message;
+        });
+
+      var pInput = document.getElementById('ctrl-participant');
+      var setCore3 = document.getElementById('set-core3');
+      var setManual7 = document.getElementById('set-manual7');
+
+      function updateLaunchLinks() {
+        var st = tel.loadState();
+        var pid = encodeURIComponent(st.participantId || 'P01');
+        var tset = encodeURIComponent(st.taskSet || 'core3');
+        document.querySelectorAll('[data-proto-launch]').forEach(function (a) {
+          var proto = a.getAttribute('data-proto-launch');
+          var mode = a.getAttribute('data-launch-mode');
+          if (mode === 'test') {
+            a.setAttribute('href', './prototype-' + proto + '/index.html?mode=test&taskSet=' + tset + '&p=' + pid);
+          } else {
+            a.setAttribute('href', './prototype-' + proto + '/index.html?mode=demo&p=' + pid);
+          }
+        });
+      }
+
+      function syncControlsFromState() {
+        var st = tel.loadState();
+        pInput.value = st.participantId || 'P01';
+        if (st.taskSet === 'manual7') setManual7.checked = true;
+        else setCore3.checked = true;
+        updateLaunchLinks();
+      }
+
+      pInput.addEventListener('change', function () {
+        var st = tel.loadState();
+        st.participantId = pInput.value.trim() || 'P01';
+        tel.saveState(st);
+        updateLaunchLinks();
+      });
+
+      [setCore3, setManual7].forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          var st = tel.loadState();
+          st.taskSet = setManual7.checked ? 'manual7' : 'core3';
+          st.queueIndex = 0;
+          tel.saveState(st);
+          updateLaunchLinks();
+        });
+      });
+
+      function renderTelemetry() {
+        var st = tel.loadState();
+        var runs = st.runs || [];
+        var completed = runs.filter(function (r) { return r.status === 'completed'; });
+        var hitCount = completed.filter(function (r) {
+          return (r.autoJudgedMatch || '').indexOf('標的命中') === 0;
+        }).length;
+        var avgTime = completed.length
+          ? (completed.reduce(function (acc, r) { return acc + (r.durationSec || 0); }, 0) / completed.length).toFixed(1)
+          : '0.0';
+        var avgClicks = runs.length
+          ? (runs.reduce(function (acc, r) { return acc + (r.clickCount || 0); }, 0) / runs.length).toFixed(1)
+          : '0.0';
+        var avgBack = runs.length
+          ? (runs.reduce(function (acc, r) { return acc + (r.backtrackCount || 0); }, 0) / runs.length).toFixed(1)
+          : '0.0';
+
+        var summaryEl = document.getElementById('telemetry-summary');
+        summaryEl.innerHTML = '';
+        [
+          { title: '已記錄任務次數（含標的命中參考）', val: runs.length + ' 筆（回報完成 ' + completed.length + ' ／ 標的命中 ' + hitCount + '）' },
+          { title: '完成任務平均耗時', val: avgTime + ' 秒' },
+          { title: '平均點擊 / 返回次數', val: avgClicks + ' 次點擊 ／ ' + avgBack + ' 次返回' }
+        ].forEach(function (card) {
+          summaryEl.appendChild(el('div', { className: 'wf-box stack-sm' }, [
+            el('div', { className: 'resource-card-meta', textContent: card.title }),
+            el('strong', { textContent: card.val })
+          ]));
+        });
+
+        var facetWrap = document.getElementById('facet-stats-wrap');
+        facetWrap.innerHTML = '';
+        var stats = tel.aggregateFilterStats(runs);
+        if (stats.length === 0) {
+          facetWrap.appendChild(el('p', { className: 'wf-box', textContent: '尚無分面篩選組合紀錄。受試者操作篩選器後將自動統計於此。' }));
+        } else {
+          var fTableWrap = el('div', { className: 'table-wrapper', tabindex: '0', role: 'region', 'aria-label': '分面篩選組合排行' });
+          var fTable = el('table', { className: 'wf-table' }, [
+            el('thead', null, [
+              el('tr', null, [
+                el('th', { scope: 'col', textContent: '架構與分面篩選組合' }),
+                el('th', { scope: 'col', textContent: '出現任務次數' })
+              ])
+            ])
+          ]);
+          var fBody = el('tbody');
+          stats.forEach(function (row) {
+            fBody.appendChild(el('tr', null, [
+              el('th', { scope: 'row', textContent: row.key }),
+              el('td', { textContent: String(row.count) })
+            ]));
+          });
+          fTable.appendChild(fBody);
+          fTableWrap.appendChild(fTable);
+          facetWrap.appendChild(fTableWrap);
+        }
+
+        var runsWrap = document.getElementById('runs-table-wrap');
+        runsWrap.innerHTML = '';
+        if (runs.length === 0) {
+          runsWrap.appendChild(el('p', { className: 'wf-box', textContent: '目前尚無任何任務執行紀錄。請於上方選擇架構並點擊「啟動正式受測」。' }));
+        } else {
+          var rWrap = el('div', { className: 'table-wrapper', tabindex: '0', role: 'region', 'aria-label': '任務執行明細紀錄' });
+          var rTable = el('table', { className: 'wf-table stack-mobile' }, [
+            el('thead', null, [
+              el('tr', null, [
+                el('th', { scope: 'col', textContent: '受試者' }),
+                el('th', { scope: 'col', textContent: '方案' }),
+                el('th', { scope: 'col', textContent: '任務' }),
+                el('th', { scope: 'col', textContent: '作答／標的對照' }),
+                el('th', { scope: 'col', textContent: '耗時(秒)' }),
+                el('th', { scope: 'col', textContent: '首點位置(區域)' }),
+                el('th', { scope: 'col', textContent: '點擊/返回' }),
+                el('th', { scope: 'col', textContent: '最後停駐項目' }),
+                el('th', { scope: 'col', textContent: '使用篩選組合' })
+              ])
+            ])
+          ]);
+          var rBody = el('tbody');
+          runs.slice().reverse().forEach(function (r) {
+            var fc = r.firstClick ? (r.firstClick.label + ' [' + r.firstClick.zone + ', ' + r.firstClick.elapsedSec + 's]') : '無';
+            var combos = (r.filterCombos || []).map(function (c) { return c.comboKey; }).join(' ; ') || '—';
+            var statusText = (r.status === 'completed' ? '回報完成' : r.status === 'skipped' ? '跳過' : '中止')
+              + '｜' + (r.autoJudgedMatch || '');
+            rBody.appendChild(el('tr', null, [
+              el('th', { scope: 'row', textContent: r.participantId }),
+              el('td', { 'data-label': '方案', textContent: '方案 ' + r.prototype }),
+              el('td', { 'data-label': '任務', textContent: r.taskId + ' ' + r.taskLabel }),
+              el('td', { 'data-label': '作答／標的對照', textContent: statusText }),
+              el('td', { 'data-label': '耗時(秒)', textContent: String(r.durationSec) }),
+              el('td', { 'data-label': '首點位置', textContent: fc }),
+              el('td', { 'data-label': '點擊/返回', textContent: r.clickCount + ' / ' + r.backtrackCount }),
+              el('td', { 'data-label': '最後停駐項目', textContent: r.completedResourceId || r.lastViewedResourceId || '—' }),
+              el('td', { 'data-label': '篩選組合', textContent: combos })
+            ]));
+          });
+          rTable.appendChild(rBody);
+          rWrap.appendChild(rTable);
+          runsWrap.appendChild(rWrap);
+        }
+      }
+
+      document.getElementById('btn-export-csv').addEventListener('click', tel.exportCSV);
+      document.getElementById('btn-export-json').addEventListener('click', tel.exportJSON);
+
+      var clearDialog = document.getElementById('clear-dialog');
+      document.getElementById('btn-clear-confirm').addEventListener('click', function () {
+        clearDialog.showModal();
+      });
+      document.getElementById('clear-close').addEventListener('click', function () { clearDialog.close(); });
+      document.getElementById('clear-cancel').addEventListener('click', function () { clearDialog.close(); });
+      document.getElementById('clear-execute').addEventListener('click', function () {
+        tel.clearAll();
+        clearDialog.close();
+        renderTelemetry();
+      });
+
+      syncControlsFromState();
+      renderTelemetry();
+    });
+  </script>
+</body>
+</html>

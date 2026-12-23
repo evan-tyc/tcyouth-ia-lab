@@ -1,0 +1,51 @@
+/* ==========================================================================
+   臺中市青年資源導流平台｜單一變因鎖定 Design Tokens (Unstyled Grayscale)
+   預留 [data-theme] 切換接口，供第四階段視覺驗證延伸使用。
+   ========================================================================== */
+
+:root,
+[data-theme="unstyled"] {
+  /* 1. 強制鎖定純灰階色票（零品牌強調色、對比度 >= 4.5:1） */
+  --bg-page: #ffffff;
+  --bg-surface: #f4f4f4;
+  --bg-surface-alt: #ebebeb;
+  --bg-inverse: #111111;
+
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --text-muted: #595959;
+  --text-inverse: #ffffff;
+
+  --border-subtle: #d0d0d0;
+  --border-strong: #767676;
+  --border-focus: #000000;
+
+  --link-color: #000000;
+
+  /* 2. 字體與字級階層（完全鎖定一致性） */
+  --font-sans: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-h1: 1.5rem;      /* 24px */
+  --text-h2: 1.125rem;    /* 18px */
+  --text-h3: 1rem;        /* 16px */
+  --text-body: 0.9375rem; /* 15px */
+  --text-meta: 0.8125rem; /* 13px */
+
+  /* 3. 8px 基礎間距尺度 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+
+  /* 4. 線框幾何與層級（關閉裝飾圓角與陰影） */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --shadow-none: none;
+
+  /* 5. 版面尺寸 */
+  --container-max: 1200px;
+  --tap-min: 44px;
+}

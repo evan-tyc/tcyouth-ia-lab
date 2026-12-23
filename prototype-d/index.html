@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="unstyled">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>資訊結構測試｜版本 D</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <link rel="stylesheet" href="../shared/base.css">
+  <script defer src="../shared/ssot-fallback.js"></script>
+  <script defer src="../shared/ssot-adapter.js"></script>
+  <script defer src="../shared/telemetry.js"></script>
+  <script defer src="../shared/platform-ui.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div id="exp-runner-mount"></div>
+
+  <div id="prototype-root" class="page-shell">
+    <a href="#main-content" class="skip-link visually-hidden">跳至主要內容</a>
+
+    <div class="utility-bar" data-track-zone="utility-bar">
+      <div class="container utility-inner">
+        <span>臺中市政府跨局處青年服務整合窗口</span>
+        <div class="utility-links">
+          <a href="#deadlines" id="util-deadlines" data-track-zone="utility-bar" data-track-label="工具列：最新徵件與受理">最新徵件與受理</a>
+          <a href="#stacking" id="util-stacking" data-track-zone="utility-bar" data-track-label="工具列：補助重複請領查詢">補助重複請領查詢</a>
+          <a href="#about" id="util-about" data-track-zone="utility-bar" data-track-label="工具列：跨局處聯絡窗口與FAQ">跨局處聯絡窗口與 FAQ</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="#home" data-nav-home data-track-zone="top-nav" data-track-label="頁首回首頁">
+          資訊結構測試
+          <small>跨局處青年服務整合入口</small>
+        </a>
+
+        <button
+          id="nav-toggle-btn"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+          data-track-zone="top-nav"
+          data-track-label="展開手機選單"
+        >選單</button>
+      </div>
+      <nav class="container" aria-label="四大主題領域與攻略導覽">
+        <ul id="primary-nav-list" class="site-nav-list"></ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="site-main container stack-lg" tabindex="-1">
+      <p>載入跨局處青年資源資料中…</p>
+    </main>
+
+    <div id="compare-dock-mount"></div>
+
+    <footer class="site-footer" data-track-zone="footer">
+      <div class="container stack-sm">
+        <p><strong>資訊結構測試</strong>｜彙整勞工局、經發局、住宅處、社會局、衛生局與中央部會資源</p>
+        <p>本平台僅提供跨局處整合導流與併領預警，實際申請條件依各主責局處當年度公告簡章為準。</p>
+        <p><a href="#about" data-nav-about data-track-zone="footer" data-track-label="頁尾認識我們">06 認識我們、跨局處聯絡窗口與 FAQ</a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

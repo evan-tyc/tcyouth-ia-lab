@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="unstyled">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>資訊結構測試｜版本 C</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <link rel="stylesheet" href="../shared/base.css">
+  <script defer src="../shared/ssot-fallback.js"></script>
+  <script defer src="../shared/ssot-adapter.js"></script>
+  <script defer src="../shared/telemetry.js"></script>
+  <script defer src="../shared/platform-ui.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div id="exp-runner-mount"></div>
+
+  <div id="prototype-root" class="page-shell">
+    <a href="#main-content" class="skip-link visually-hidden">跳至主要內容</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="#hub" data-nav-home data-track-zone="top-nav" data-track-label="頁首回探索庫">
+          資訊結構測試
+          <small>跨局處青年資源探索資料庫</small>
+        </a>
+
+        <button
+          id="nav-toggle-btn"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+          data-track-zone="top-nav"
+          data-track-label="展開手機選單"
+        >選單</button>
+      </div>
+      <nav class="container" aria-label="主要功能導覽">
+        <ul id="primary-nav-list" class="site-nav-list"></ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="site-main container stack-lg" tabindex="-1">
+      <p>載入跨局處青年資源資料庫中…</p>
+    </main>
+
+    <div id="compare-dock-mount"></div>
+
+    <footer class="site-footer" data-track-zone="footer">
+      <div class="container stack-sm">
+        <p><strong>資訊結構測試</strong>｜跨局處青年服務整合查詢平台（涵蓋勞工局、經發局、住宅處、社會局、衛生局與中央部會）</p>
+        <p>本平台僅提供跨局處整合導流與併領預警，實際申請條件依各主責局處當年度公告簡章為準。</p>
+        <p><a href="#about" data-nav-about data-track-zone="footer" data-track-label="頁尾認識我們與窗口">公告申辦、跨局處窗口與常見問答</a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
